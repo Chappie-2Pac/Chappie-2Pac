@@ -33,7 +33,7 @@ Chappie combines its orchestration core with an integrated `custom-llm-lab` data
 ## Verification
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,180 tests and 1,216 subtests locally verified
-- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 112 offline tests with Python 3.10–3.12 CI and stable v1.1.0 release
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 617 offline tests, 6 skipped, and the public v1.0.0 release
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Python 3.10–3.12 test matrix
 
 ## How I approach AI engineering
@@ -70,6 +70,7 @@ integration and strong software engineering matter equally.
 
 - Read the [Optimismus Prime architecture](https://github.com/Chappie-2Pac/optimismus-prime#architecture) for the control-plane design.
 - Run the [Chappie v1.0.0 quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start) for integrated provenance-aware data preparation and training orchestration.
+- Open the [Chappie CLI entrypoint](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.0/scripts/run_chappie_tmux.py) to see the supported launcher.
 - Review the [Seniorbot pipeline](https://github.com/Chappie-2Pac/seniorbot#architecture) for edge voice-AI boundaries.
 
 ## Contact

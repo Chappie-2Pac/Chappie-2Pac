@@ -28,7 +28,7 @@ Chappie verbindet seinen Orchestrierungskern mit einer integrierten `custom-llm-
 ## Verifikation
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: lokal 1.180 Tests und 1.216 Subtests verifiziert
-- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 107 Offline-Tests, Package-Build und öffentlicher Import-Smoke-Test
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 617 Offline-Tests, 6 übersprungen und der öffentliche v1.0.0-Release
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Testmatrix für Python 3.10–3.12
 
 ## So entwickle ich KI-Systeme
@@ -58,6 +58,7 @@ AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems Eng
 
 - [Optimismus-Prime-Architektur](https://github.com/Chappie-2Pac/optimismus-prime#architecture)
 - [Chappie-v1.0.0-Quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start)
+- [Chappie-CLI-Einstiegspunkt](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.0/scripts/run_chappie_tmux.py)
 - [Seniorbot-Pipeline](https://github.com/Chappie-2Pac/seniorbot#architecture)
 
 ## Kontakt
