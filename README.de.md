@@ -27,14 +27,14 @@ Chappie verbindet seinen Orchestrierungskern mit einer integrierten Datenaufbere
 ## Verifikation
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.130 Tests unter Python 3.13 verifiziert
-- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Öffentlicher Chappie-v1.0.1-Release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.1) mit Offline-Testsuite und Rust-Engine-Smoke-Tests
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Öffentlicher Chappie-v1.0.2-Release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.2) mit Offline-Testsuite, Workflow-Demo-Receipt und Rust-Engine-Smoke-Tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Testmatrix für Python 3.10–3.12
 
 ## Proof-Galerie
 
 | Chappie CLI und tmux-Sidebar | Optimismus-Prime-Release-Gate | Seniorbot-Pipelinevertrag |
 |---|---|---|
-| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.1/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
+| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.2/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
 
 Die Bilder sind illustrative Terminal-Transkriptkarten auf Basis realer lokaler
 Läufe, keine Screenshots oder generierten Produkt-Mockups.
@@ -72,8 +72,8 @@ AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems Eng
 ## Einstieg
 
 - [Optimismus-Prime-Architektur](https://github.com/Chappie-2Pac/optimismus-prime#architecture)
-- [Chappie-v1.0.1-Quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start)
-- [Chappie-CLI-Einstiegspunkt](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.1/scripts/run_chappie_tmux.py)
+- [Chappie-v1.0.2-Quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start)
+- [Chappie-CLI-Einstiegspunkt](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.2/scripts/run_chappie_tmux.py)
 - [Seniorbot-Pipeline](https://github.com/Chappie-2Pac/seniorbot#architecture)
 
 ## Kontakt
