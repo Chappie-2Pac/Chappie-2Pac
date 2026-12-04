@@ -28,22 +28,22 @@ My work connects applied AI with serious systems engineering:
 | [Chappie](https://github.com/Chappie-2Pac/chappie-public) | Integrated provenance-first data curation, deterministic teaching units, quality gates, and Unsloth/QLoRA training orchestration |
 | [Seniorbot](https://github.com/Chappie-2Pac/seniorbot) | ASR → dialogue → local LLM → TTS orchestration with replaceable adapters and bounded state |
 
-Chappie combines its orchestration core with an integrated `custom-llm-lab` data-curation layer: source extraction, provenance-aware chunking, teaching-unit generation, validation, review, and export continue into a GPU-first Unsloth/QLoRA training path. The public repository presents the reproducible engineering surface; private datasets, model weights, and runtime artifacts remain outside the public snapshot.
+Chappie combines its orchestration core with an integrated data-curation layer: source extraction, provenance-aware chunking, teaching-unit generation, validation, review, and export continue into a GPU-first Unsloth/QLoRA training path. The public repository presents the reproducible engineering surface; private datasets, model weights, and runtime artifacts remain outside the public snapshot.
 
 ## Verification
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,130 tests locally verified under Python 3.13
-- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Public v1.0.0 release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) with the offline test suite and Rust engine smoke tests
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Public v1.0.1 release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.1) with the offline test suite and Rust engine smoke tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Python 3.10–3.12 test matrix
 
 ## Proof gallery
 
 | Chappie CLI and tmux sidebar | Optimismus Prime release gate | Seniorbot pipeline contract |
 |---|---|---|
-| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/main/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
+| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.1/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
 
-These are captured terminal outputs from real local runs, not generated product
-mockups.
+These are illustrative terminal transcript cards based on real local runs, not
+screenshots or generated product mockups.
 
 ## How to frame the work
 
@@ -52,11 +52,9 @@ mockups.
 > quality gates, an explicit Access Guard security layer, and edge-deployment
 > contracts for Jetson-class hardware.
 
-The public repositories use curated 1.0 release commits so a reviewer can read
-the engineering surface quickly; the complete development source and private
-working history remain in the private source backup. In an interview, I can
-walk through the design decisions, failure modes, and verification evidence
-behind each release.
+The public repositories use curated 1.0 release snapshots so a reviewer can
+read the engineering surface quickly. In an interview, I can walk through the
+design decisions, failure modes, and verification evidence behind each release.
 
 ## How I approach AI engineering
 
@@ -91,8 +89,8 @@ integration and strong software engineering matter equally.
 ## Start here
 
 - Read the [Optimismus Prime architecture](https://github.com/Chappie-2Pac/optimismus-prime#architecture) for the control-plane design.
-- Run the [Chappie v1.0.0 quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start) for integrated provenance-aware data preparation and training orchestration.
-- Open the [Chappie CLI entrypoint](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.0/scripts/run_chappie_tmux.py) to see the supported launcher.
+- Run the [Chappie v1.0.1 quickstart](https://github.com/Chappie-2Pac/chappie-public#quick-start) for integrated provenance-aware data preparation and training orchestration.
+- Open the [Chappie CLI entrypoint](https://github.com/Chappie-2Pac/chappie-public/blob/v1.0.1/scripts/run_chappie_tmux.py) to see the supported launcher.
 - Review the [Seniorbot pipeline](https://github.com/Chappie-2Pac/seniorbot#architecture) for edge voice-AI boundaries.
 
 ## Contact
