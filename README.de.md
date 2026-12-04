@@ -19,7 +19,8 @@ Meine Arbeit verbindet angewandte KI mit ernsthaftem Systems Engineering:
 | Projekt | Was es zeigt |
 |---|---|
 | [Optimismus Prime](https://github.com/Chappie-2Pac/optimismus-prime) | SQLite-CAS-Zustandswechsel, Lease Fencing, deterministisches Dispatching, Receipts, Replay-Behandlung und Recovery |
-| [Chappie](https://github.com/Chappie-2Pac/chappie-public) · [Release v1.0.0](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) | Provenienzorientierte Datenaufbereitung, deterministische Teaching Units, Qualitätsgates und Unsloth/QLoRA-Trainingsorchestrierung |
+| [Chappie](https://github.com/Chappie-2Pac/chappie-public) 
+| Provenienzorientierte Datenaufbereitung, deterministische Teaching Units, Qualitätsgates und Unsloth/QLoRA-Trainingsorchestrierung |
 | [Seniorbot](https://github.com/Chappie-2Pac/seniorbot) | ASR → Dialog → lokales LLM → TTS mit austauschbaren Adaptern und begrenztem Zustand |
 
 Chappie verbindet seinen Orchestrierungskern mit einer integrierten `custom-llm-lab`-Datenaufbereitung: Quellenextraktion, Provenienz, Chunking, Teaching-Unit-Erzeugung, Validierung, Review und Export führen in einen GPU-orientierten Unsloth/QLoRA-Trainingspfad. Das öffentliche Repository zeigt die reproduzierbare Engineering-Oberfläche; private Datensätze, Modellgewichte und Laufzeitartefakte bleiben außerhalb des öffentlichen Snapshots.
