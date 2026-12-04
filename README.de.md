@@ -14,23 +14,6 @@ Meine Arbeit verbindet angewandte KI mit ernsthaftem Systems Engineering:
 - hardwareunabhängige Sprachassistenten-Architektur
 - reproduzierbare Tests, Receipts, Zustandswechsel und Wiederanlaufpfade
 
-## Portfolio-Architektur
-
-```mermaid
-flowchart LR
-    S[Quellen und Bedienerintention] --> C[Chappie<br/>Provenienz + Rust + QLoRA]
-    V[Sprache und Edge-Eingabe] --> B[Seniorbot<br/>ASR + Dialog + lokales LLM + TTS]
-    C --> O[Optimismus Prime<br/>Zustand + Dispatch + Recovery]
-    B --> O
-    O --> E[Receipts, Audits und Release-Nachweise]
-    C --> E
-```
-
-Die drei öffentlichen Repositories zeigen zusammenhängende Ebenen desselben
-Engineering-Ansatzes: vertrauenswürdige Datenaufbereitung, begrenzte Edge-KI-
-Laufzeitverträge und eine deterministische Control Plane für zustandsbehaftete
-Ausführung.
-
 ## Ausgewählte Projekte
 
 | Projekt | Was es zeigt |
@@ -44,7 +27,7 @@ Chappie verbindet seinen Orchestrierungskern mit einer integrierten `custom-llm-
 ## Verifikation
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.130 Tests unter Python 3.13 verifiziert
-- [Öffentlicher Chappie-v1.0.0-Release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) 617 Offline-Tests, 6 übersprungen und der öffentliche v1.0.0-Release
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Öffentlicher Chappie-v1.0.0-Release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) mit Offline-Testsuite und Rust-Engine-Smoke-Tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Testmatrix für Python 3.10–3.12
 
 ## Proof-Galerie

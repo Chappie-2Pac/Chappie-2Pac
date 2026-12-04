@@ -20,22 +20,6 @@ My work connects applied AI with serious systems engineering:
 - hardware-agnostic voice-assistant architecture
 - reproducible tests, receipts, state transitions, and recovery paths
 
-## Portfolio architecture
-
-```mermaid
-flowchart LR
-    S[Source data and operator intent] --> C[Chappie<br/>provenance + Rust + QLoRA]
-    V[Voice and edge input] --> B[Seniorbot<br/>ASR + dialogue + local LLM + TTS]
-    C --> O[Optimismus Prime<br/>state + dispatch + recovery]
-    B --> O
-    O --> E[Receipts, audits, and release evidence]
-    C --> E
-```
-
-The three public repositories show complementary layers of the same
-engineering approach: trustworthy data preparation, bounded edge-AI runtime
-contracts, and a deterministic control plane for stateful execution.
-
 ## Selected projects
 
 | Project | What it demonstrates |
@@ -49,7 +33,7 @@ Chappie combines its orchestration core with an integrated `custom-llm-lab` data
 ## Verification
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,130 tests locally verified under Python 3.13
-- [Chappie public release v1.0.0](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) 617 offline tests, 6 skipped, and the public v1.0.0 release
+- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Public v1.0.0 release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) with the offline test suite and Rust engine smoke tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Python 3.10–3.12 test matrix
 
 ## Proof gallery
