@@ -55,6 +55,9 @@ screenshots or generated product mockups.
 The public repositories use curated 1.0 release snapshots so a reviewer can
 read the engineering surface quickly. In an interview, I can walk through the
 design decisions, failure modes, and verification evidence behind each release.
+The implementation was developed iteratively in a private workspace with
+hundreds of commits; these public repositories are intentionally curated
+source-only release snapshots, not the complete private development history.
 
 ## How I approach AI engineering
 

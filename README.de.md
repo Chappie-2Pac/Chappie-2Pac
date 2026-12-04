@@ -24,6 +24,11 @@ Meine Arbeit verbindet angewandte KI mit ernsthaftem Systems Engineering:
 
 Chappie verbindet seinen Orchestrierungskern mit einer integrierten Datenaufbereitung: Quellenextraktion, Provenienz, Chunking, Teaching-Unit-Erzeugung, Validierung, Review und Export führen in einen GPU-orientierten Unsloth/QLoRA-Trainingspfad. Das öffentliche Repository zeigt die reproduzierbare Engineering-Oberfläche; private Datensätze, Modellgewichte und Laufzeitartefakte bleiben außerhalb des öffentlichen Snapshots.
 
+Die Implementierung entstand iterativ in einem privaten Workspace mit
+hunderten Commits; die öffentlichen Repositories sind bewusst kuratierte
+Source-only-Release-Snapshots und nicht die vollständige private
+Entwicklungshistorie.
+
 ## Verifikation
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.130 Tests unter Python 3.13 verifiziert
