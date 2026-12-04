@@ -31,7 +31,7 @@ Entwicklungshistorie.
 
 ## Verifikation
 
-- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.130 Tests unter Python 3.13 verifiziert
+- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.131 Tests lokal bestanden; CI führt dieselbe Suite unter Python 3.11 aus
 - [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Öffentlicher Chappie-v1.0.4-Release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.4) mit Offline-Testsuite, Workflow-Demo-Receipt und Rust-Engine-Smoke-Tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Testmatrix für Python 3.10–3.12
 

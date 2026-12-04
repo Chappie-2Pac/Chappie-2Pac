@@ -32,7 +32,7 @@ Chappie combines its orchestration core with an integrated data-curation layer: 
 
 ## Verification
 
-- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,130 tests locally verified under Python 3.13
+- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,131 tests passing locally; CI runs the same suite under Python 3.11
 - [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) [Public v1.0.4 release](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.4) with the offline test suite, workflow demo receipt, and Rust engine smoke tests
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Python 3.10–3.12 test matrix
 
