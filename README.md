@@ -20,6 +20,12 @@ My work connects applied AI with serious systems engineering:
 - hardware-agnostic voice-assistant architecture
 - reproducible tests, receipts, state transitions, and recovery paths
 
+## Roles I am targeting
+
+AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems
+Engineer, Edge AI Engineer, or AI Platform Engineer roles where reliable model
+integration and strong software engineering matter equally.
+
 ## Selected projects
 
 | Project | What it demonstrates |
@@ -40,7 +46,7 @@ Chappie combines its orchestration core with an integrated data-curation layer: 
 
 | Chappie CLI and tmux sidebar | Optimismus Prime release gate | Seniorbot pipeline contract |
 |---|---|---|
-| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.4/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
+| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.4/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/v1.0.1/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/v0.1.1/docs/assets/seniorbot-pipeline-proof.svg) |
 
 These are illustrative terminal transcript cards based on real local runs, not
 screenshots or generated product mockups.
@@ -75,12 +81,6 @@ source-only release snapshots, not the complete private development history.
 Python · POSIX shell · SQLite · Git · Linux · pytest · local LLM runtimes ·
 Unsloth/QLoRA · ASR/TTS adapter design · YAML/JSON workflow contracts ·
 provenance and data quality tooling · explicit security boundaries
-
-## Roles I am targeting
-
-AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems
-Engineer, Edge AI Engineer, or AI Platform Engineer roles where reliable model
-integration and strong software engineering matter equally.
 
 ## Portfolio case studies
 

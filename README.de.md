@@ -14,6 +14,13 @@ Meine Arbeit verbindet angewandte KI mit ernsthaftem Systems Engineering:
 - hardwareunabhängige Sprachassistenten-Architektur
 - reproduzierbare Tests, Receipts, Zustandswechsel und Wiederanlaufpfade
 
+## Zielrollen
+
+AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems
+Engineer, Edge AI Engineer oder AI Platform Engineer – überall dort, wo
+zuverlässige Modellintegration und starkes Software Engineering gleichermaßen
+zählen.
+
 ## Ausgewählte Projekte
 
 | Projekt | Was es zeigt |
@@ -39,7 +46,7 @@ Entwicklungshistorie.
 
 | Chappie CLI und tmux-Sidebar | Optimismus-Prime-Release-Gate | Seniorbot-Pipelinevertrag |
 |---|---|---|
-| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.4/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
+| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/v1.0.4/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/v1.0.1/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/v0.1.1/docs/assets/seniorbot-pipeline-proof.svg) |
 
 Die Bilder sind illustrative Terminal-Transkriptkarten auf Basis realer lokaler
 Läufe, keine Screenshots oder generierten Produkt-Mockups.
@@ -62,10 +69,6 @@ Läufe, keine Screenshots oder generierten Produkt-Mockups.
 ## Kerntechnologien
 
 Python · POSIX Shell · SQLite · Git · Linux · pytest · lokale LLM-Laufzeiten · Unsloth/QLoRA · ASR/TTS-Adapterdesign · YAML/JSON-Workflow-Verträge · Provenienz- und Datenqualitätstools · explizite Sicherheitsgrenzen
-
-## Zielrollen
-
-AI Engineer, LLM Infrastructure Engineer, Applied AI Engineer, Agent Systems Engineer, Edge AI Engineer oder AI Platform Engineer – überall dort, wo zuverlässige Modellintegration und starkes Software Engineering gleichermaßen zählen.
 
 ## Portfolio-Fallstudien
 
