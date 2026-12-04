@@ -14,22 +14,54 @@ Meine Arbeit verbindet angewandte KI mit ernsthaftem Systems Engineering:
 - hardwareunabhängige Sprachassistenten-Architektur
 - reproduzierbare Tests, Receipts, Zustandswechsel und Wiederanlaufpfade
 
+## Portfolio-Architektur
+
+```mermaid
+flowchart LR
+    S[Quellen und Bedienerintention] --> C[Chappie<br/>Provenienz + Rust + QLoRA]
+    V[Sprache und Edge-Eingabe] --> B[Seniorbot<br/>ASR + Dialog + lokales LLM + TTS]
+    C --> O[Optimismus Prime<br/>Zustand + Dispatch + Recovery]
+    B --> O
+    O --> E[Receipts, Audits und Release-Nachweise]
+    C --> E
+```
+
+Die drei öffentlichen Repositories zeigen zusammenhängende Ebenen desselben
+Engineering-Ansatzes: vertrauenswürdige Datenaufbereitung, begrenzte Edge-KI-
+Laufzeitverträge und eine deterministische Control Plane für zustandsbehaftete
+Ausführung.
+
 ## Ausgewählte Projekte
 
 | Projekt | Was es zeigt |
 |---|---|
 | [Optimismus Prime](https://github.com/Chappie-2Pac/optimismus-prime) | SQLite-CAS-Zustandswechsel, Lease Fencing, deterministisches Dispatching, Receipts, Replay-Behandlung und Recovery |
-| [Chappie](https://github.com/Chappie-2Pac/chappie-public) 
-| Provenienzorientierte Datenaufbereitung, deterministische Teaching Units, Qualitätsgates und Unsloth/QLoRA-Trainingsorchestrierung |
+| [Chappie](https://github.com/Chappie-2Pac/chappie-public) | Provenienzorientierte Datenaufbereitung, deterministische Teaching Units, Qualitätsgates und Unsloth/QLoRA-Trainingsorchestrierung |
 | [Seniorbot](https://github.com/Chappie-2Pac/seniorbot) | ASR → Dialog → lokales LLM → TTS mit austauschbaren Adaptern und begrenztem Zustand |
 
 Chappie verbindet seinen Orchestrierungskern mit einer integrierten `custom-llm-lab`-Datenaufbereitung: Quellenextraktion, Provenienz, Chunking, Teaching-Unit-Erzeugung, Validierung, Review und Export führen in einen GPU-orientierten Unsloth/QLoRA-Trainingspfad. Das öffentliche Repository zeigt die reproduzierbare Engineering-Oberfläche; private Datensätze, Modellgewichte und Laufzeitartefakte bleiben außerhalb des öffentlichen Snapshots.
 
 ## Verifikation
 
-- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: lokal 1.180 Tests und 1.216 Subtests verifiziert
+- [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Vollständige Control-Plane-Testsuite: 1.130 Tests unter Python 3.13 verifiziert
 - [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 617 Offline-Tests, 6 übersprungen und der öffentliche v1.0.0-Release
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Testmatrix für Python 3.10–3.12
+
+## Proof-Galerie
+
+| Chappie CLI und tmux-Sidebar | Optimismus-Prime-Release-Gate | Seniorbot-Pipelinevertrag |
+|---|---|---|
+| ![Chappie tmux proof](https://raw.githubusercontent.com/Chappie-2Pac/chappie-public/main/docs/assets/chappie-tmux-proof.svg) | ![Optimismus verification proof](https://raw.githubusercontent.com/Chappie-2Pac/optimismus-prime/main/docs/assets/optimismus-verification-proof.svg) | ![Seniorbot pipeline proof](https://raw.githubusercontent.com/Chappie-2Pac/seniorbot/main/docs/assets/seniorbot-pipeline-proof.svg) |
+
+Die Bilder zeigen aufgezeichnete Ausgaben realer lokaler Läufe, keine
+generierten Produkt-Mockups.
+
+## Formulierung für den Lebenslauf
+
+> Entwicklung eines deterministischen, auditierbaren LLM-Data-Engineering- und
+> Fine-Tuning-Frameworks mit Python und Rust, CUDA/QLoRA-Trainingspfaden,
+> Provenienz- und Qualitätsgates, expliziter Access-Guard-Sicherheitsschicht
+> sowie Edge-Deployment-Verträgen für Jetson-Klasse-Hardware.
 
 ## So entwickle ich KI-Systeme
 
