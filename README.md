@@ -49,7 +49,7 @@ Chappie combines its orchestration core with an integrated `custom-llm-lab` data
 ## Verification
 
 - [![Optimismus Prime CI](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/optimismus-prime/actions/workflows/ci.yml) Full control-plane verification suite: 1,130 tests locally verified under Python 3.13
-- [![Chappie CI](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/chappie-public/actions/workflows/ci.yml) 617 offline tests, 6 skipped, and the public v1.0.0 release
+- [Chappie public release v1.0.0](https://github.com/Chappie-2Pac/chappie-public/releases/tag/v1.0.0) 617 offline tests, 6 skipped, and the public v1.0.0 release
 - [![Seniorbot CI](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Chappie-2Pac/seniorbot/actions/workflows/ci.yml) Python 3.10–3.12 test matrix
 
 ## Proof gallery
